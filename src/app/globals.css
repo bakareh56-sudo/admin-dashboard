@@ -1,0 +1,23 @@
+/* Tailwind removed — using MUI for all styling */
+
+:root {
+  --background: #0f1117;
+  --foreground: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: #0f1117;
+  color: #ffffff;
+  font-family: 'Inter', 'Roboto', Arial, sans-serif;
+  margin: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: rgba(255,255,255,0.03); }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
+
+.MuiButtonBase-root:focus-visible { outline: 2px solid #6c63ff; }
